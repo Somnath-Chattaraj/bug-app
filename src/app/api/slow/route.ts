@@ -1,8 +1,8 @@
 import { NextResponse } from 'next/server';
 
 export async function GET() {
-  const delay = 10000;
-  console.log(`[${new Date().toISOString()}] Received request for /api/slow, delaying for ${delay}ms...`);
+  const delay = 0;
+  console.log(`[${new Date().toISOString()}] Received request for /api/slow, no artificial delay applied.`);
 
   await new Promise((resolve) => setTimeout(resolve, delay));
 
